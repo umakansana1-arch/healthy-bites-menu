@@ -1,10 +1,10 @@
 # Healthy Bites Menu
 
-A small, mobile-friendly static website for the Healthy Bites 14-day menu. It is published free with GitHub Pages.
+A mobile-friendly static website for the Healthy Bites 14-day menu and tiffin service photos. It is published free with GitHub Pages.
 
-## Add or update the menu
+## Update the photos
 
-Upload the menu image to the repository's top level and name it `menu.jpg`. The page will display it automatically. Keep the image reasonably sized so it loads quickly on phones.
+Replace `menu.png` and `healthy-bites-promo.png` in the repository's top level to update the images shown on the site.
 
 ## Website address
 
